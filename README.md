@@ -192,7 +192,7 @@ Currently expanding into **Flutter** and **iOS / Swift** to ship cross-platform 
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=EkremYigit&theme=tokyo-night&bg_color=1A1B27&color=7AA2F7&line=7AA2F7&point=BB9AF7&hide_border=true&area=true" alt="Contribution Activity Graph" />
 </p>
 
-<sub>📌 These widgets reflect public activity. For a private-aware language / contribution breakdown, see <code>SETUP.md</code> → Adım 2 (<code>jstrieb/github-stats</code> fork).</sub>
+<sub>📌 Includes anonymized private contributions: daily counts only, never repository names or code.</sub>
 
 <!-- ============================================================== -->
 <!-- 6. RECENT ACTIVITY — placeholder for future RSS auto-update     -->
