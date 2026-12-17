@@ -189,7 +189,7 @@ Currently expanding into **Flutter** and **iOS / Swift** to ship cross-platform 
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=EkremYigit&theme=tokyo-night&bg_color=1A1B27&color=7AA2F7&line=7AA2F7&point=BB9AF7&hide_border=true&area=true" alt="Contribution Activity Graph" />
+  <img src="https://ghchart.rshah.org/7AA2F7/EkremYigit" alt="Contribution calendar" />
 </p>
 
 <sub>📌 Includes anonymized private contributions: daily counts only, never repository names or code.</sub>
@@ -226,4 +226,3 @@ Currently expanding into **Flutter** and **iOS / Swift** to ship cross-platform 
   </a>
 </p>
 
-<sub>📍 İzmir, Türkiye · Open to mobile engineering opportunities</sub>
