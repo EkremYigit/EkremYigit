@@ -59,7 +59,7 @@ Currently expanding into **Flutter** and **iOS / Swift** to ship cross-platform 
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/EkremYigit/eczane-acil-flutter/main/screenshots/banner.png" width="720" alt="EczaneAcil promotional banner showing the app on two phones" />
+  <img src="https://raw.githubusercontent.com/EkremYigit/eczane-acil-flutter/main/screenshots/banner.png" width="720" alt="EczaneAcil App Store banner: Her An, En Yakın Açık Eczane" />
 </p>
 
 <p align="center">
