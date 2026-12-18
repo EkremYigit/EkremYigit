@@ -9,7 +9,23 @@
 </h1>
 
 <!-- ============================================================== -->
-<!-- 2. INTRO — Senior / Builder narrative                           -->
+<!-- 2. GITHUB ACTIVITY — calendar (assets/activity.svg) + streak    -->
+<!-- ============================================================== -->
+
+### 📊 GitHub Activity
+
+<p align="center">
+  <img src="./assets/activity.svg" alt="Contribution calendar, last 12 months" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=EkremYigit&hide_border=false&border=1E3A2B&background=0B1410&stroke=1E3A2B&ring=39D353&fire=39D353&currStreakNum=D5F5E3&sideNums=D5F5E3&currStreakLabel=39D353&sideLabels=8FB8A0&dates=8FB8A0" alt="GitHub Streak" />
+</p>
+
+<sub>📌 Includes anonymized private contributions: daily counts only, never repository names or code.</sub>
+
+<!-- ============================================================== -->
+<!-- 3. INTRO — Senior / Builder narrative                           -->
 <!-- ============================================================== -->
 
 ### About me
@@ -20,10 +36,10 @@ For the last 3 years I've focused on **Modular Framework & SDK Architecture** �
 
 Currently expanding into **Flutter** and **iOS / Swift** to ship cross-platform from a single head, while going deeper on system design and large-scale mobile architecture.
 
-> Most of my work lives in **private repositories**. The stats below count private contributions, so they reflect real activity — never repository contents.
+> Most of my work lives in **private repositories**. The stats above count private contributions, so they reflect real activity — never repository contents.
 
 <!-- ============================================================== -->
-<!-- 3. CURRENT FOCUS                                                 -->
+<!-- 4. CURRENT FOCUS                                                 -->
 <!-- ============================================================== -->
 
 ### 🎯 Current Focus
@@ -33,7 +49,7 @@ Currently expanding into **Flutter** and **iOS / Swift** to ship cross-platform 
 - 🏗 Going deep on **system design & large-scale mobile architecture** — moving from Android specialist to all-around mobile engineer
 
 <!-- ============================================================== -->
-<!-- 4. FEATURED PROJECT — eczane-acil-flutter                       -->
+<!-- 5. FEATURED PROJECT — eczane-acil-flutter                       -->
 <!-- ============================================================== -->
 
 ### 🌟 Featured Project
@@ -91,7 +107,7 @@ Currently expanding into **Flutter** and **iOS / Swift** to ship cross-platform 
 </p>
 
 <!-- ============================================================== -->
-<!-- 5. SKILLS & TOOLS — Shields.io badges                            -->
+<!-- 6. SKILLS & TOOLS — Shields.io badges                            -->
 <!-- ============================================================== -->
 
 ### 🛠 Skills & Tools
@@ -179,23 +195,7 @@ Currently expanding into **Flutter** and **iOS / Swift** to ship cross-platform 
 ![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
 
 <!-- ============================================================== -->
-<!-- 6. GITHUB ACTIVITY — streak + activity graph                    -->
-<!-- ============================================================== -->
-
-### 📊 GitHub Activity
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=EkremYigit&theme=tokyonight&hide_border=true&background=1A1B27&stroke=7AA2F7&ring=BB9AF7&fire=BB9AF7&currStreakLabel=7AA2F7" alt="GitHub Streak" />
-</p>
-
-<p align="center">
-  <img src="https://ghchart.rshah.org/7AA2F7/EkremYigit" alt="Contribution calendar" />
-</p>
-
-<sub>📌 Includes anonymized private contributions: daily counts only, never repository names or code.</sub>
-
-<!-- ============================================================== -->
-<!-- 6. RECENT ACTIVITY — placeholder for future RSS auto-update     -->
+<!-- 7. RECENT ACTIVITY — placeholder for future RSS auto-update     -->
 <!-- ============================================================== -->
 
 ### 📝 Recent Articles on Medium
@@ -209,7 +209,7 @@ Currently expanding into **Flutter** and **iOS / Swift** to ship cross-platform 
 </p>
 
 <!-- ============================================================== -->
-<!-- 7. CONNECT — footer with social/contact badges                  -->
+<!-- 8. CONNECT — footer with social/contact badges                  -->
 <!-- ============================================================== -->
 
 ### 🤝 Connect
